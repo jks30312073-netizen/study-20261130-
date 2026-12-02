@@ -4,7 +4,7 @@ import streamlit as st
 import plotly.express as px
 
 # 데이터 읽기 (검증된 실제 파일 경로로 수정)
-df = pd.read_csv("/content/drive/MyDrive/엔지니어링_데이터 분석 261130/data/analysis_result.csv", index_col=0)
+df = pd.read_csv("analysis_result.csv", index_col=0)
 df.측정시각 = pd.to_datetime(df.측정시각)
 
 # 제목과 설명
